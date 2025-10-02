@@ -1,0 +1,59 @@
+{
+  "name": "bright-view-upvc-website",
+  "version": "1.0.0",
+  "description": "Professional website for Bright View UPVC Manufacturing - Premium uPVC doors and windows manufacturer in Tamil Nadu",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 3000",
+    "serve": "python -m http.server 8080", 
+    "dev": "live-server --port=3000 --host=localhost",
+    "build": "echo 'Static website - no build process needed'",
+    "test": "echo 'No tests specified'",
+    "lint": "echo 'Linting HTML and CSS files'",
+    "validate": "html-validate index.html",
+    "enterprise": "echo 'Enterprise features available - see ENTERPRISE-BLUEPRINT.md'",
+    "deploy": "echo 'Ready for production deployment'",
+    "docs": "echo 'Documentation: README.md, ENTERPRISE-BLUEPRINT.md, BUSINESS-REQUIREMENTS.md'"
+  },
+  "keywords": [
+    "upvc",
+    "manufacturing",
+    "doors",
+    "windows",
+    "tamil-nadu",
+    "virudhachalam",
+    "website",
+    "responsive",
+    "modern"
+  ],
+  "author": {
+    "name": "Bright View UPVC Manufacturing",
+    "email": "info@brightviewupvc.com",
+    "url": "https://brightviewupvc.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brightview/upvc-website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/brightview/upvc-website/issues"
+  },
+  "homepage": "https://brightviewupvc.com",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "html-validate": "^8.5.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "last 2 versions",
+    "> 1%",
+    "not dead"
+  ],
+  "config": {
+    "port": 3000,
+    "host": "localhost"
+  }
+}

@@ -1,0 +1,24 @@
+# Netlify redirects file
+
+# Redirect www to non-www
+https://www.brightviewupvc.netlify.app/* https://brightviewupvc.netlify.app/:splat 301!
+
+# Redirect HTTP to HTTPS
+http://brightviewupvc.netlify.app/* https://brightviewupvc.netlify.app/:splat 301!
+
+# Single Page Application fallback
+/*    /index.html   200
+
+# SEO friendly redirects for common UPVC search terms
+/upvc-doors    /#products    200
+/upvc-windows  /#products    200
+/services      /#services    200
+/about         /#about       200
+/contact       /#contact     200
+/gallery       /#gallery     200
+
+# Location-based redirects
+/virudhachalam  /  200
+/tamil-nadu     /  200
+/chennai        /  200
+/cuddalore      /  200
