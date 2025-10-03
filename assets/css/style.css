@@ -638,6 +638,181 @@ input:focus, textarea:focus, select:focus {
     }
 }
 
+/* Enhanced Hero Background Animations */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px) rotate(12deg) scale(1);
+        opacity: 0.8;
+    }
+    33% {
+        transform: translateY(-15px) rotate(15deg) scale(1.02);
+        opacity: 0.9;
+    }
+    66% {
+        transform: translateY(-8px) rotate(10deg) scale(0.98);
+        opacity: 0.85;
+    }
+}
+
+@keyframes float-delayed {
+    0%, 100% {
+        transform: translateY(0px) rotate(-6deg) scale(1);
+        opacity: 0.7;
+    }
+    40% {
+        transform: translateY(-18px) rotate(-3deg) scale(1.03);
+        opacity: 0.85;
+    }
+    80% {
+        transform: translateY(-5px) rotate(-9deg) scale(0.97);
+        opacity: 0.75;
+    }
+}
+
+@keyframes float-slow {
+    0%, 100% {
+        transform: translateY(0px) rotate(3deg) scale(1);
+        opacity: 0.75;
+    }
+    50% {
+        transform: translateY(-12px) rotate(6deg) scale(1.01);
+        opacity: 0.9;
+    }
+}
+
+@keyframes gentle-pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.3;
+    }
+    50% {
+        transform: scale(1.05);
+        opacity: 0.5;
+    }
+}
+
+.animate-float {
+    animation: float 8s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+    animation: float-delayed 10s ease-in-out infinite 3s;
+}
+
+.animate-float-slow {
+    animation: float-slow 12s ease-in-out infinite 6s;
+}
+
+/* Enhanced floating elements with better gradients */
+.floating-element {
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.floating-element:hover {
+    transform: scale(1.1);
+    opacity: 0.9;
+}
+
+/* Enhanced Hero Section Styling */
+#home {
+    background-attachment: fixed;
+}
+
+/* Premium Glass Morphism Effects */
+.glass-element {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.6), rgba(59, 130, 246, 0.3));
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(59, 130, 246, 0.4);
+    box-shadow: 
+        0 8px 32px rgba(59, 130, 246, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+.glass-element:hover {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.7), rgba(59, 130, 246, 0.4));
+    box-shadow: 
+        0 12px 40px rgba(59, 130, 246, 0.3),
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+/* Enhanced color visibility for floating elements */
+.floating-window {
+    background: linear-gradient(135deg, 
+        rgba(255, 255, 255, 0.8) 0%,
+        rgba(59, 130, 246, 0.4) 50%,
+        rgba(147, 51, 234, 0.3) 100%);
+    border: 2px solid rgba(59, 130, 246, 0.5);
+    box-shadow: 
+        0 8px 32px rgba(59, 130, 246, 0.25),
+        inset 0 2px 4px rgba(255, 255, 255, 0.6);
+}
+
+/* Subtle gradient overlays for depth */
+.gradient-overlay-light {
+    background: linear-gradient(135deg, 
+        rgba(59, 130, 246, 0.05) 0%,
+        rgba(147, 51, 234, 0.03) 25%,
+        rgba(236, 72, 153, 0.04) 50%,
+        rgba(59, 130, 246, 0.02) 75%,
+        rgba(16, 185, 129, 0.03) 100%);
+}
+
+/* Light beam effects */
+.light-beam {
+    background: linear-gradient(180deg, 
+        rgba(59, 130, 246, 0.2) 0%,
+        rgba(59, 130, 246, 0.1) 30%,
+        rgba(59, 130, 246, 0.05) 60%,
+        transparent 100%);
+}
+
+/* YouTube Video Styling */
+.hero-media-container iframe {
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+.hero-media-container iframe:hover {
+    transform: scale(1.02);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+}
+
+/* YouTube badges styling */
+.youtube-badge {
+    backdrop-filter: blur(10px);
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Stats cards with elegant glass effect */
+.stats-card {
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    background: rgba(255, 255, 255, 0.7);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+/* CTA buttons enhanced for light background */
+.cta-button {
+    box-shadow: 0 8px 25px rgba(30, 64, 175, 0.2);
+}
+
+.cta-button:hover {
+    box-shadow: 0 12px 35px rgba(30, 64, 175, 0.3);
+}
+
 /* Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
     * {
@@ -651,6 +826,12 @@ input:focus, textarea:focus, select:focus {
     }
     
     #enterprise-trigger {
+        animation: none !important;
+    }
+    
+    .animate-float,
+    .animate-float-delayed,
+    .animate-float-slow {
         animation: none !important;
     }
 }
